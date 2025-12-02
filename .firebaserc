@@ -1,0 +1,16 @@
+{
+  "projects": {
+    "default": "arsene-essaie",
+    "development": "arsene-essaie-dev",
+    "production": "arsene-essaie-prod"
+  },
+  "targets": {
+    "arsene-essaie": {
+      "hosting": {
+        "arsene-app": [
+          "arsene-essaie"
+        ]
+      }
+    }
+  }
+}
